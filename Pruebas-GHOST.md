@@ -1,6 +1,6 @@
 # Pruebas GHOST
 
-Aquí tienes enlaces a las secciones principales de la wiki:
+A continuación se muestran las secciones principales de la WIKI
 
 - [Listado de funcionalidades ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Listado-de-funcionalidades)
 - [Escenarios de pruebas ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Escenarios)
