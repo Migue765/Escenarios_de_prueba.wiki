@@ -1,1 +1,7 @@
-Welcome to the Escenarios_de_prueba wiki!
+# Pruebas GHOST
+
+A continuación se muestran las secciones principales de la WIKI
+
+- [Listado de funcionalidades ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Listado-de-funcionalidades)
+- [Escenarios de pruebas ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Escenarios)
+- [Pro y Contras ](https://github.com/Migue765/Escenarios_de_prueba/wiki/PROS-Y-CONTRAS-DE-CYPRESS-Y-KRAKEN)
