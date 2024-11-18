@@ -3,10 +3,13 @@ integrantes
 
 # Grupo 6
 ## Integrantes
-* [Natalia Arango](mailto:a.arandio@uniandes.edu.co)
-* [Jazmín Cordoba](mailto:jn.cordobap1@uniandes.edu.co)
-* [Miguel Gómez](mailto:ma.gomeza1@uniandes.edu.co)
-* [Juan Mejía](mailto:je.mejiai1@uniandes.edu.co)
+
+| Nombre          | Correo                      |
+|-----------------|-----------------------------|
+| Natalia Arango  | a.arandio@uniandes.edu.co   |
+| Jazmín Cordoba  | jn.cordobap1@uniandes.edu.co|
+| Miguel Gómez    | ma.gomeza1@uniandes.edu.co  |
+| Juan Mejía      | je.mejiai1@uniandes.edu.co  |
 
 A continuación se muestran las secciones principales de la WIKI
 
