@@ -10,6 +10,9 @@
 
 A continuación se muestran las secciones principales de la WIKI
 
+- [Estrategia de prueba 1](https://uniandes-my.sharepoint.com/:b:/g/personal/jn_cordobap1_uniandes_edu_co/EffyFy_28SpPs0Xp2azbrvEBAVPFMp4XVvDhz4iTjcle1g?e=m8gfXs)
+- [Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:b:/g/personal/jn_cordobap1_uniandes_edu_co/EffyFy_28SpPs0Xp2azbrvEBAVPFMp4XVvDhz4iTjcle1g?e=Kr2GpZ)
+
 - [Listado de funcionalidades ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Listado-de-funcionalidades)
 - [Escenarios de pruebas ](https://github.com/Migue765/Escenarios_de_prueba/wiki/Escenarios)
 - [Pro y Contras Kraken y Cypres](https://github.com/Migue765/Escenarios_de_prueba/wiki/Pros-y-contras-Kraken%E2%80%90Cypress)
