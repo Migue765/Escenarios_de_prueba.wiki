@@ -29,4 +29,4 @@
 ---
 
 ### Video Demostrativo
-- [Semana 6 Video]()
+- [Semana 6 Video](https://www.youtube.com/watch?v=IBWIw16uz44&t=23s&ab_channel=jazminb)
