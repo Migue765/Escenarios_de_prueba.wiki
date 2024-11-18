@@ -2,11 +2,11 @@
 
 | Identificador | Descripción | Funcionalidad Asociada 
 |-----------|-----------|-----------|
-|E001| Acceso al perfil de usuario desde el menú  |Acceso al Perfil de Usuario(Profiles)|
-|E002| Visualización de datos del perfil |Acceso al Perfil de Usuario(Profiles) |
-|E003| Visualización de actividad del usuario |Acceso al Perfil de Usuario(Profiles)|
-|E004| Ingreso a login con password invalido |Acceso al Perfil de Usuario(Profiles)|
-|E005| Ingreso a login validando título del registro e ingreso a dashboard |Acceso al Perfil de Usuario(Profiles) |
+|E001| Acceso al perfil de usuario desde el menú  |Acceso al Perfil de Usuario (Profile)|
+|E002| Visualización de datos del perfil |Acceso al Perfil de Usuario (Profile) |
+|E003| Visualización de actividad del usuario |Acceso al Perfil de Usuario(Profile)|
+|E004| Ingreso a login con password invalido |Acceso al Perfil de Usuario(Profile)|
+|E005| Ingreso a login validando título del registro e ingreso a dashboard |Acceso al Perfil de Usuario(Profile) |
 |E006| Agregar un nuevo miembro y verificar que aparece en la lista de miembros.  |Gestión de Miembros (Members) |
 |E007| Editar la información de un miembro existente y guardar los cambios.|Gestión de Miembros (Members) |
 |E008| Creación de una nueva página y verificación en la lista de páginas. | Gestión de Contenidos (Páginas, Publicaciones, Borradores|
