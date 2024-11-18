@@ -1,8 +1,6 @@
 # Pruebas GHOST
 
-## Grupo 6
-### Integrantes
-
+### Grupo 6 Integrantes
 | Nombre          | Correo                      |
 |-----------------|-----------------------------|
 | Natalia Arango  | a.arandio@uniandes.edu.co   |
