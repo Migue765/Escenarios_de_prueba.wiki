@@ -12,7 +12,6 @@
 - **Limitado a pruebas visuales**: Aunque es excelente para detectar diferencias visuales, no puede reemplazar pruebas de funcionalidad, por lo que se necesitarán otras herramientas como Cypress para probar la lógica.
 - **Dificultad en la configuración avanzada**: Para escenarios complejos, la configuración del umbral de tolerancia o la comparación de pantallas con varios elementos dinámicos puede requerir ajustes finos.
 - **Problemas con contenido dinámico**: Si las aplicaciones contienen elementos dinámicos (como animaciones o cambios de estado de componentes), puede haber falsos positivos al comparar las capturas.
-- **Menos características avanzadas**: Carece de algunas características avanzadas que se encuentran en herramientas más completas.
 
 ### **BackstopJS**
 **Pros:**
