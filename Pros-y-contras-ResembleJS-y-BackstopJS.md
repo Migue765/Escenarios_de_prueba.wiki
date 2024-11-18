@@ -1,4 +1,4 @@
-### **ResembleJS**
+## **ResembleJS**
 **Pros:**
 - **Detección de diferencias visuales**: Se puede realizar comparaciones pixel a pixel de las capturas de pantalla, útil para detectar cambios visuales exactos entre versiones.
 - **Integración sencilla**: Es fácil de integrar con herramientas como Cypress, permitiendo realizar comparaciones visuales junto con pruebas funcionales.
@@ -13,7 +13,7 @@
 - **Dificultad en la configuración avanzada**: Para escenarios complejos, la configuración del umbral de tolerancia o la comparación de pantallas con varios elementos dinámicos puede requerir ajustes finos.
 - **Problemas con contenido dinámico**: Si las aplicaciones contienen elementos dinámicos (como animaciones o cambios de estado de componentes), puede haber falsos positivos al comparar las capturas.
 
-### **BackstopJS**
+## **BackstopJS**
 **Pros:**
 - **Pruebas de regresión visual a nivel de flujo completo**: Se puede ofrecer una solución más completa para realizar pruebas visuales comparando vistas entre diferentes versiones de la aplicación.
 - **Flujos de trabajo integrados**: Se puede ejecutar comparaciones visuales automatizadas en múltiples navegadores y configuraciones, ayudando a probar consistencia visual entre plataformas.
