@@ -1,8 +1,7 @@
 # Pruebas GHOST
-integrantes
 
-# Grupo 6
-## Integrantes
+## Grupo 6
+### Integrantes
 
 | Nombre          | Correo                      |
 |-----------------|-----------------------------|
