@@ -1,5 +1,4 @@
 
-```markdown
 ### **ResembleJS**
 **Pros:**
 - **Detección de diferencias visuales**: Permite realizar comparaciones pixel a pixel de las capturas de pantalla, útil para detectar cambios visuales exactos entre versiones.
@@ -35,4 +34,4 @@
 - **Requiere mantenimiento**: Al ser una herramienta de código abierto, puede requerir más mantenimiento y ajustes manuales.
 
 Dado que Ghost es una plataforma de publicación de contenido con mucho énfasis en la interfaz, **BackstopJS** podría ser más adecuado si necesitas una herramienta completa para regresiones visuales, mientras que **ResembleJS** puede ser útil para comparaciones rápidas de pantallas específicas dentro de las pruebas en Cypress.
-```
+
