@@ -2,9 +2,9 @@
 
 | Identificador | Descripción | Funcionalidad Asociada 
 |-----------|-----------|-----------|
-|E001| Registro de un nuevo usuario con email inválido  |Registro e Inicio de Sesión |
-|E002| Registro de un nuevo usuario con  datos vacíos |Registro e Inicio de Sesión |
-|E003| Registro de un nuevo usuario correcto y el ingreso al dashboard |Registro e Inicio de Sesión |
+|E001| Acceso al perfil de usuario desde el menú  |Verificar que el usuario pueda acceder a su perfil desde el menú de usuario. |
+|E002| Visualización de datos del perfil |Comprobar que el sistema muestre el nombre, correo electrónico y otros datos personales del usuario en su perfil. |
+|E003| Visualización de actividad del usuario |Validar que el perfil muestre la actividad reciente del usuario, como publicaciones o comentarios.|
 |E004| Ingreso a login con password invalido |Registro e Inicio de Sesión |
 |E005| Ingreso a login validando título del registro e ingreso a dashboard |Registro e Inicio de Sesión |
 |E006| Agregar un nuevo miembro y verificar que aparece en la lista de miembros.  |Gestión de Miembros (Members) |
