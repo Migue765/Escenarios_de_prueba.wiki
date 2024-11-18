@@ -1,11 +1,11 @@
 # Escenarios de prueba seleccionados para regresión visual
-| Identificador | Descripción | Funcionalidad Asociada 
-|-----------|-----------|-----------|
-|E002| Visualización de datos del perfil |Acceso al Perfil de Usuario (Profile) |
-|E006| Agregar un nuevo miembro y verificar que aparece en la lista de miembros.  |Gestión de Miembros (Members) |
-|E008| Creación de una nueva página y verificación en la lista de páginas. | Gestión de Contenidos (Páginas, Publicaciones, Borradores|
-|E011| Crear una nueva etiqueta y verificar que esté disponible para asignar a publicaciones. | Administración de Etiquetas y Secciones |
-|E016| Actualizar la descripción del sitio en la configuración general.  |Gestión de Configuración (Settings) |
+| Identificador | Descripción | Funcionalidad Asociada |Herramienta 1|Herramienta 2|
+|-----------|-----------|-----------|-----------|-----------|
+|E002| Visualización de datos del perfil |Acceso al Perfil de Usuario (Profile) | Kraken|Cypress|
+|E006| Agregar un nuevo miembro y verificar que aparece en la lista de miembros.  |Gestión de Miembros (Members) | | Kraken|Cypress|
+|E008| Creación de una nueva página y verificación en la lista de páginas. | Gestión de Contenidos (Páginas, Publicaciones, Borradores| | Kraken|Cypress|
+|E011| Crear una nueva etiqueta y verificar que esté disponible para asignar a publicaciones. | Administración de Etiquetas y Secciones | | Kraken|Cypress|
+|E016| Actualizar la descripción del sitio en la configuración general.  |Gestión de Configuración (Settings) | | Kraken|Cypress|
 
 
 # Escenarios de prueba
