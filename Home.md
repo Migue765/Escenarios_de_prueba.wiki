@@ -20,3 +20,6 @@ Funcionalidades y esvcenarios
 Análisis
 - [Pro y Contras Kraken y Cypres](https://github.com/Migue765/Escenarios_de_prueba/wiki/Pros-y-contras-Kraken%E2%80%90Cypress)
 - [Pro y Contras ResembleJS y BackstopJS]()
+------------
+Video
+- [semana 6] ()
